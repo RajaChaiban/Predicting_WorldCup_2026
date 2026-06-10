@@ -13,6 +13,11 @@ ELO_START = 1500.0
 # Recency
 DEFAULT_HALF_LIFE_MONTHS = 15.0
 
+# Training window: fit the MODEL on the last ~4 years only (rosters/tactics drift), per
+# DESIGN.md 3. NOTE: Elo is still reconstructed over FULL history (accumulated strength);
+# only the training matrix / Dixon-Coles fit are restricted to this window.
+TRAIN_SINCE = "2022-06-01"
+
 # Match importance weight (also used as Elo K multiplier flavor and a feature)
 IMPORTANCE = {
     "friendly": 1.0,

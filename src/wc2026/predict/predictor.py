@@ -10,12 +10,12 @@ from wc2026.models.calibrate import IsotonicThreeClass
 from wc2026.models.blend import rps_optimal_blend, apply_blend
 from wc2026.simulate.dixon_coles import fit_dixon_coles, team_lambdas
 from wc2026.simulate.montecarlo import simulate_wdl
-from wc2026.config import DEFAULT_HALF_LIFE_MONTHS
+from wc2026.config import DEFAULT_HALF_LIFE_MONTHS, TRAIN_SINCE
 
 
 class Predictor:
     def __init__(self, half_life=DEFAULT_HALF_LIFE_MONTHS, use_mc=True, mc_n=10000,
-                 train_since="2018-01-01"):
+                 train_since=TRAIN_SINCE):
         self.half_life = half_life
         self.use_mc = use_mc
         self.mc_n = mc_n

@@ -35,7 +35,7 @@ def load_data():
     return make_synthetic_results(n_teams=24, n_matches=3000, seed=2026), False
 
 
-TRAIN_SINCE = "2018-01-01"
+from wc2026.config import TRAIN_SINCE
 
 
 def main():
