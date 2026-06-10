@@ -1,0 +1,541 @@
+{
+  "champion": "Argentina",
+  "firsts": {
+    "A": "Mexico",
+    "B": "Canada",
+    "C": "Brazil",
+    "D": "Paraguay",
+    "E": "Ecuador",
+    "F": "Japan",
+    "G": "Belgium",
+    "H": "Spain",
+    "I": "France",
+    "J": "Argentina",
+    "K": "Colombia",
+    "L": "England"
+  },
+  "seconds": {
+    "A": "South Korea",
+    "B": "Switzerland",
+    "C": "Morocco",
+    "D": "Australia",
+    "E": "Germany",
+    "F": "Netherlands",
+    "G": "Iran",
+    "H": "Uruguay",
+    "I": "Norway",
+    "J": "Austria",
+    "K": "Portugal",
+    "L": "Croatia"
+  },
+  "best_thirds": [
+    {
+      "group": "D",
+      "team": "Turkey",
+      "epts": 3.985
+    },
+    {
+      "group": "I",
+      "team": "Senegal",
+      "epts": 3.893
+    },
+    {
+      "group": "J",
+      "team": "Algeria",
+      "epts": 3.717
+    },
+    {
+      "group": "A",
+      "team": "Czech Republic",
+      "epts": 3.648
+    },
+    {
+      "group": "E",
+      "team": "Ivory Coast",
+      "epts": 3.618
+    },
+    {
+      "group": "G",
+      "team": "Egypt",
+      "epts": 3.595
+    },
+    {
+      "group": "C",
+      "team": "Scotland",
+      "epts": 3.328
+    },
+    {
+      "group": "L",
+      "team": "Panama",
+      "epts": 3.016
+    }
+  ],
+  "standings": {
+    "A": [
+      {
+        "team": "Mexico",
+        "epts": 6.596
+      },
+      {
+        "team": "South Korea",
+        "epts": 4.356
+      },
+      {
+        "team": "Czech Republic",
+        "epts": 3.648
+      },
+      {
+        "team": "South Africa",
+        "epts": 1.986
+      }
+    ],
+    "B": [
+      {
+        "team": "Canada",
+        "epts": 6.328
+      },
+      {
+        "team": "Switzerland",
+        "epts": 6.159
+      },
+      {
+        "team": "Bosnia and Herzegovina",
+        "epts": 2.478
+      },
+      {
+        "team": "Qatar",
+        "epts": 1.836
+      }
+    ],
+    "C": [
+      {
+        "team": "Brazil",
+        "epts": 6.756
+      },
+      {
+        "team": "Morocco",
+        "epts": 5.49
+      },
+      {
+        "team": "Scotland",
+        "epts": 3.328
+      },
+      {
+        "team": "Haiti",
+        "epts": 1.185
+      }
+    ],
+    "D": [
+      {
+        "team": "Paraguay",
+        "epts": 4.458
+      },
+      {
+        "team": "Australia",
+        "epts": 4.043
+      },
+      {
+        "team": "Turkey",
+        "epts": 3.985
+      },
+      {
+        "team": "United States",
+        "epts": 3.814
+      }
+    ],
+    "E": [
+      {
+        "team": "Ecuador",
+        "epts": 6.268
+      },
+      {
+        "team": "Germany",
+        "epts": 5.994
+      },
+      {
+        "team": "Ivory Coast",
+        "epts": 3.618
+      },
+      {
+        "team": "Curaçao",
+        "epts": 0.808
+      }
+    ],
+    "F": [
+      {
+        "team": "Japan",
+        "epts": 5.781
+      },
+      {
+        "team": "Netherlands",
+        "epts": 5.619
+      },
+      {
+        "team": "Sweden",
+        "epts": 2.61
+      },
+      {
+        "team": "Tunisia",
+        "epts": 2.507
+      }
+    ],
+    "G": [
+      {
+        "team": "Belgium",
+        "epts": 5.815
+      },
+      {
+        "team": "Iran",
+        "epts": 4.671
+      },
+      {
+        "team": "Egypt",
+        "epts": 3.595
+      },
+      {
+        "team": "New Zealand",
+        "epts": 2.264
+      }
+    ],
+    "H": [
+      {
+        "team": "Spain",
+        "epts": 7.096
+      },
+      {
+        "team": "Uruguay",
+        "epts": 5.489
+      },
+      {
+        "team": "Saudi Arabia",
+        "epts": 2.142
+      },
+      {
+        "team": "Cape Verde",
+        "epts": 1.936
+      }
+    ],
+    "I": [
+      {
+        "team": "France",
+        "epts": 6.156
+      },
+      {
+        "team": "Norway",
+        "epts": 4.546
+      },
+      {
+        "team": "Senegal",
+        "epts": 3.893
+      },
+      {
+        "team": "Iraq",
+        "epts": 1.886
+      }
+    ],
+    "J": [
+      {
+        "team": "Argentina",
+        "epts": 7.452
+      },
+      {
+        "team": "Austria",
+        "epts": 3.892
+      },
+      {
+        "team": "Algeria",
+        "epts": 3.717
+      },
+      {
+        "team": "Jordan",
+        "epts": 1.606
+      }
+    ],
+    "K": [
+      {
+        "team": "Colombia",
+        "epts": 6.067
+      },
+      {
+        "team": "Portugal",
+        "epts": 5.86
+      },
+      {
+        "team": "Uzbekistan",
+        "epts": 2.408
+      },
+      {
+        "team": "DR Congo",
+        "epts": 2.146
+      }
+    ],
+    "L": [
+      {
+        "team": "England",
+        "epts": 6.421
+      },
+      {
+        "team": "Croatia",
+        "epts": 5.415
+      },
+      {
+        "team": "Panama",
+        "epts": 3.016
+      },
+      {
+        "team": "Ghana",
+        "epts": 1.732
+      }
+    ]
+  },
+  "results": {
+    "73": {
+      "team_a": "South Korea",
+      "team_b": "Switzerland",
+      "p_a_adv": 0.428,
+      "p_b_adv": 0.572,
+      "winner": "Switzerland",
+      "match": 73
+    },
+    "74": {
+      "team_a": "Ecuador",
+      "team_b": "Turkey",
+      "p_a_adv": 0.639,
+      "p_b_adv": 0.361,
+      "winner": "Ecuador",
+      "match": 74
+    },
+    "75": {
+      "team_a": "Japan",
+      "team_b": "Morocco",
+      "p_a_adv": 0.509,
+      "p_b_adv": 0.491,
+      "winner": "Japan",
+      "match": 75
+    },
+    "76": {
+      "team_a": "Brazil",
+      "team_b": "Netherlands",
+      "p_a_adv": 0.621,
+      "p_b_adv": 0.379,
+      "winner": "Brazil",
+      "match": 76
+    },
+    "77": {
+      "team_a": "France",
+      "team_b": "Egypt",
+      "p_a_adv": 0.75,
+      "p_b_adv": 0.25,
+      "winner": "France",
+      "match": 77
+    },
+    "78": {
+      "team_a": "Germany",
+      "team_b": "Norway",
+      "p_a_adv": 0.586,
+      "p_b_adv": 0.414,
+      "winner": "Germany",
+      "match": 78
+    },
+    "79": {
+      "team_a": "Mexico",
+      "team_b": "Scotland",
+      "p_a_adv": 0.69,
+      "p_b_adv": 0.31,
+      "winner": "Mexico",
+      "match": 79
+    },
+    "80": {
+      "team_a": "England",
+      "team_b": "Senegal",
+      "p_a_adv": 0.68,
+      "p_b_adv": 0.32,
+      "winner": "England",
+      "match": 80
+    },
+    "81": {
+      "team_a": "Paraguay",
+      "team_b": "Algeria",
+      "p_a_adv": 0.544,
+      "p_b_adv": 0.456,
+      "winner": "Paraguay",
+      "match": 81
+    },
+    "82": {
+      "team_a": "Belgium",
+      "team_b": "Czech Republic",
+      "p_a_adv": 0.708,
+      "p_b_adv": 0.292,
+      "winner": "Belgium",
+      "match": 82
+    },
+    "83": {
+      "team_a": "Portugal",
+      "team_b": "Croatia",
+      "p_a_adv": 0.684,
+      "p_b_adv": 0.316,
+      "winner": "Portugal",
+      "match": 83
+    },
+    "84": {
+      "team_a": "Spain",
+      "team_b": "Austria",
+      "p_a_adv": 0.766,
+      "p_b_adv": 0.234,
+      "winner": "Spain",
+      "match": 84
+    },
+    "85": {
+      "team_a": "Canada",
+      "team_b": "Ivory Coast",
+      "p_a_adv": 0.583,
+      "p_b_adv": 0.417,
+      "winner": "Canada",
+      "match": 85
+    },
+    "86": {
+      "team_a": "Argentina",
+      "team_b": "Uruguay",
+      "p_a_adv": 0.712,
+      "p_b_adv": 0.288,
+      "winner": "Argentina",
+      "match": 86
+    },
+    "87": {
+      "team_a": "Colombia",
+      "team_b": "Panama",
+      "p_a_adv": 0.862,
+      "p_b_adv": 0.138,
+      "winner": "Colombia",
+      "match": 87
+    },
+    "88": {
+      "team_a": "Australia",
+      "team_b": "Iran",
+      "p_a_adv": 0.537,
+      "p_b_adv": 0.463,
+      "winner": "Australia",
+      "match": 88
+    },
+    "89": {
+      "team_a": "Ecuador",
+      "team_b": "France",
+      "p_a_adv": 0.52,
+      "p_b_adv": 0.48,
+      "winner": "Ecuador",
+      "match": 89
+    },
+    "90": {
+      "team_a": "Switzerland",
+      "team_b": "Japan",
+      "p_a_adv": 0.42,
+      "p_b_adv": 0.58,
+      "winner": "Japan",
+      "match": 90
+    },
+    "91": {
+      "team_a": "Brazil",
+      "team_b": "Germany",
+      "p_a_adv": 0.62,
+      "p_b_adv": 0.38,
+      "winner": "Brazil",
+      "match": 91
+    },
+    "92": {
+      "team_a": "Mexico",
+      "team_b": "England",
+      "p_a_adv": 0.426,
+      "p_b_adv": 0.574,
+      "winner": "England",
+      "match": 92
+    },
+    "93": {
+      "team_a": "Portugal",
+      "team_b": "Spain",
+      "p_a_adv": 0.423,
+      "p_b_adv": 0.577,
+      "winner": "Spain",
+      "match": 93
+    },
+    "94": {
+      "team_a": "Paraguay",
+      "team_b": "Belgium",
+      "p_a_adv": 0.478,
+      "p_b_adv": 0.522,
+      "winner": "Belgium",
+      "match": 94
+    },
+    "95": {
+      "team_a": "Argentina",
+      "team_b": "Australia",
+      "p_a_adv": 0.815,
+      "p_b_adv": 0.185,
+      "winner": "Argentina",
+      "match": 95
+    },
+    "96": {
+      "team_a": "Canada",
+      "team_b": "Colombia",
+      "p_a_adv": 0.286,
+      "p_b_adv": 0.714,
+      "winner": "Colombia",
+      "match": 96
+    },
+    "97": {
+      "team_a": "Ecuador",
+      "team_b": "Japan",
+      "p_a_adv": 0.553,
+      "p_b_adv": 0.447,
+      "winner": "Ecuador",
+      "match": 97
+    },
+    "98": {
+      "team_a": "Spain",
+      "team_b": "Belgium",
+      "p_a_adv": 0.72,
+      "p_b_adv": 0.28,
+      "winner": "Spain",
+      "match": 98
+    },
+    "99": {
+      "team_a": "Brazil",
+      "team_b": "England",
+      "p_a_adv": 0.592,
+      "p_b_adv": 0.408,
+      "winner": "Brazil",
+      "match": 99
+    },
+    "100": {
+      "team_a": "Argentina",
+      "team_b": "Colombia",
+      "p_a_adv": 0.669,
+      "p_b_adv": 0.331,
+      "winner": "Argentina",
+      "match": 100
+    },
+    "101": {
+      "team_a": "Ecuador",
+      "team_b": "Spain",
+      "p_a_adv": 0.367,
+      "p_b_adv": 0.633,
+      "winner": "Spain",
+      "match": 101
+    },
+    "102": {
+      "team_a": "Brazil",
+      "team_b": "Argentina",
+      "p_a_adv": 0.355,
+      "p_b_adv": 0.645,
+      "winner": "Argentina",
+      "match": 102
+    },
+    "104": {
+      "team_a": "Spain",
+      "team_b": "Argentina",
+      "p_a_adv": 0.418,
+      "p_b_adv": 0.582,
+      "winner": "Argentina",
+      "match": 104
+    }
+  }
+}
