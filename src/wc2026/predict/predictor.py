@@ -14,13 +14,22 @@ from wc2026.config import DEFAULT_HALF_LIFE_MONTHS
 
 
 class Predictor:
-    def __init__(self, half_life=DEFAULT_HALF_LIFE_MONTHS, use_mc=True, mc_n=10000):
+    def __init__(self, half_life=DEFAULT_HALF_LIFE_MONTHS, use_mc=True, mc_n=10000,
+                 train_since="2018-01-01"):
         self.half_life = half_life
         self.use_mc = use_mc
         self.mc_n = mc_n
+        self.train_since = train_since
 
     def fit(self, results):
-        self.results_ = reconstruct_elo(results)
+        # Reconstruct Elo over FULL history (accurate current ratings), then train on a
+        # recent slice so ancient matches don't dilute the model (DESIGN.md 3).
+        elo_full = reconstruct_elo(results)
+        self.ratings_ = current_ratings(results)
+        if self.train_since is not None:
+            self.results_ = elo_full[elo_full["date"] >= self.train_since].reset_index(drop=True)
+        else:
+            self.results_ = elo_full
         X, y, meta = build_training_matrix(self.results_)
         y = np.asarray(y)
         # hold out the most recent slice for calibration + blend weights
@@ -43,7 +52,6 @@ class Predictor:
             sources_cal.append(mc_cal)
         self.weights_ = rps_optimal_blend(sources_cal, y[cal])
 
-        self.ratings_ = current_ratings(results)
         self.X_columns_ = X.columns
         self._cache_team_form()
         return self

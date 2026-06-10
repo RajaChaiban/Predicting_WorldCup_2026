@@ -10,8 +10,10 @@ Run from the project root:
 import sys
 from pathlib import Path
 
-# Make src/ importable when running this script directly.
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+# Make src/ and the project root importable when running this script directly.
+_ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(_ROOT / "src"))
+sys.path.insert(0, str(_ROOT))
 
 from wc2026.data.synthetic import make_synthetic_results
 from wc2026.data.elo import reconstruct_elo
@@ -33,10 +35,17 @@ def load_data():
     return make_synthetic_results(n_teams=24, n_matches=3000, seed=2026), False
 
 
+TRAIN_SINCE = "2018-01-01"
+
+
 def main():
     df, is_real = load_data()
 
-    X, y, meta = build_training_matrix(reconstruct_elo(df))
+    # Reconstruct Elo over full history, then evaluate on the recent slice.
+    elo = reconstruct_elo(df)
+    if is_real:
+        elo = elo[elo["date"] >= TRAIN_SINCE].reset_index(drop=True)
+    X, y, meta = build_training_matrix(elo)
     report = walk_forward(X, y, meta, n_folds=3)
     print("\n=== Backtest (walk-forward) ===")
     print("Mean RPS (model):           ", round(report["mean_rps_model"], 4))

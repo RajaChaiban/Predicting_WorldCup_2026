@@ -34,6 +34,10 @@ def normalize_results(df: pd.DataFrame) -> pd.DataFrame:
     if out["neutral"].dtype == object:
         out["neutral"] = out["neutral"].astype(str).str.lower().isin(["true", "1", "yes"])
     out["neutral"] = out["neutral"].astype(bool)
+    # Drop unplayed/scheduled matches (the dataset ships future fixtures with NaN scores).
+    out["home_score"] = pd.to_numeric(out["home_score"], errors="coerce")
+    out["away_score"] = pd.to_numeric(out["away_score"], errors="coerce")
+    out = out.dropna(subset=["home_score", "away_score"])
     out["home_score"] = out["home_score"].astype(int)
     out["away_score"] = out["away_score"].astype(int)
     return out.sort_values("date").reset_index(drop=True)[REQUIRED_COLS]
