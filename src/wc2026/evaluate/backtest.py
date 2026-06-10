@@ -59,6 +59,8 @@ def walk_forward(X, y, meta, n_folds=3, half_life=DEFAULT_HALF_LIFE_MONTHS):
             "brier_model": multiclass_brier(p_model, y[te]),
             "logloss_model": log_loss_wrap(p_model, y[te]),
             "acc_model": accuracy(p_model, y[te]),
+            "pred_draw_rate": float(p_model[:, 1].mean()),
+            "obs_draw_rate": float((y[te] == 1).mean()),
             "blend_weights": weights.tolist(),
         })
     mean_delta = float(np.mean([f["rps_delta"] for f in folds])) if folds else float("nan")

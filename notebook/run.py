@@ -55,6 +55,8 @@ def main():
         print(f"  fold {i}: RPS model={f['rps_model']:.4f}  "
               f"baseline={f['rps_baseline1']:.4f}  delta={f['rps_delta']:+.4f}  "
               f"acc={f['acc_model']:.3f}  weights={[round(w,2) for w in f['blend_weights']]}")
+        print(f"          draw rate  predicted={f['pred_draw_rate']:.3f}  "
+              f"observed={f['obs_draw_rate']:.3f}")
 
     p = Predictor(use_mc=True).fit(df)
 
