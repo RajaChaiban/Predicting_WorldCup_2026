@@ -1,73 +1,73 @@
-﻿group,team_a,team_b,venue,P(A win),P(draw),P(B win),called,coverage
-A,Mexico,South Africa,home:Mexico,0.763,0.161,0.076,Mexico,ok
-A,Mexico,South Korea,home:Mexico,0.593,0.222,0.184,Mexico,ok
-A,Mexico,Czech Republic,home:Mexico,0.646,0.207,0.147,Mexico,ok
-A,South Africa,South Korea,neutral,0.152,0.248,0.6,South Korea,ok
-A,South Africa,Czech Republic,neutral,0.202,0.285,0.512,Czech Republic,ok
-A,South Korea,Czech Republic,neutral,0.414,0.29,0.296,South Korea,ok
-B,Canada,Bosnia and Herzegovina,home:Canada,0.728,0.186,0.086,Canada,ok
-B,Canada,Qatar,home:Canada,0.811,0.131,0.058,Canada,ok
-B,Canada,Switzerland,home:Canada,0.375,0.269,0.355,Canada,ok
-B,Bosnia and Herzegovina,Qatar,neutral,0.422,0.279,0.299,Bosnia and Herzegovina,ok
-B,Bosnia and Herzegovina,Switzerland,neutral,0.096,0.201,0.703,Switzerland,ok
-B,Qatar,Switzerland,neutral,0.074,0.132,0.794,Switzerland,ok
-C,Brazil,Morocco,neutral,0.461,0.286,0.253,Brazil,ok
-C,Brazil,Haiti,neutral,0.888,0.088,0.024,Brazil,ok
-C,Brazil,Scotland,neutral,0.719,0.177,0.104,Brazil,ok
-C,Morocco,Haiti,neutral,0.75,0.197,0.053,Morocco,ok
-C,Morocco,Scotland,neutral,0.575,0.273,0.152,Morocco,ok
-C,Haiti,Scotland,neutral,0.15,0.22,0.63,Scotland,ok
-D,United States,Paraguay,home:United States,0.305,0.298,0.397,Paraguay,ok
-D,United States,Australia,home:United States,0.333,0.279,0.388,Australia,ok
-D,United States,Turkey,home:United States,0.365,0.229,0.406,Turkey,ok
-D,Paraguay,Australia,neutral,0.388,0.32,0.291,Paraguay,ok
-D,Paraguay,Turkey,neutral,0.397,0.294,0.31,Paraguay,ok
-D,Australia,Turkey,neutral,0.375,0.28,0.345,Australia,ok
-E,Germany,Curaçao,neutral,0.894,0.081,0.024,Germany,ok
-E,Germany,Ivory Coast,neutral,0.595,0.253,0.153,Germany,ok
-E,Germany,Ecuador,neutral,0.29,0.324,0.386,Ecuador,ok
-E,Curaçao,Ivory Coast,neutral,0.091,0.216,0.693,Ivory Coast,ok
-E,Curaçao,Ecuador,neutral,0.015,0.121,0.864,Ecuador,ok
-E,Ivory Coast,Ecuador,neutral,0.098,0.317,0.585,Ecuador,ok
-F,Netherlands,Japan,neutral,0.337,0.286,0.378,Japan,ok
-F,Netherlands,Sweden,neutral,0.656,0.212,0.131,Netherlands,ok
-F,Netherlands,Tunisia,neutral,0.633,0.244,0.123,Netherlands,ok
-F,Japan,Sweden,neutral,0.673,0.207,0.119,Japan,ok
-F,Japan,Tunisia,neutral,0.631,0.243,0.127,Japan,ok
-F,Sweden,Tunisia,neutral,0.382,0.292,0.326,Sweden,ok
-G,Belgium,Egypt,neutral,0.558,0.268,0.175,Belgium,ok
-G,Belgium,Iran,neutral,0.462,0.272,0.266,Belgium,ok
-G,Belgium,New Zealand,neutral,0.659,0.242,0.1,Belgium,ok
-G,Egypt,Iran,neutral,0.272,0.29,0.438,Iran,ok
-G,Egypt,New Zealand,neutral,0.461,0.313,0.225,Egypt,ok
-G,Iran,New Zealand,neutral,0.575,0.27,0.154,Iran,ok
-H,Spain,Cape Verde,neutral,0.85,0.112,0.037,Spain,ok
-H,Spain,Saudi Arabia,neutral,0.818,0.136,0.046,Spain,ok
-H,Spain,Uruguay,neutral,0.52,0.283,0.197,Spain,ok
-H,Cape Verde,Saudi Arabia,neutral,0.313,0.338,0.349,Saudi Arabia,ok
-H,Cape Verde,Uruguay,neutral,0.07,0.225,0.705,Uruguay,ok
-H,Saudi Arabia,Uruguay,neutral,0.08,0.243,0.678,Uruguay,ok
-I,France,Senegal,neutral,0.553,0.27,0.177,France,ok
-I,France,Iraq,neutral,0.718,0.211,0.071,France,ok
-I,France,Norway,neutral,0.535,0.257,0.209,France,ok
-I,Senegal,Iraq,neutral,0.537,0.27,0.193,Senegal,ok
-I,Senegal,Norway,neutral,0.312,0.276,0.412,Norway,ok
-I,Iraq,Norway,neutral,0.125,0.236,0.638,Norway,ok
-J,Argentina,Algeria,neutral,0.725,0.209,0.066,Argentina,ok
-J,Argentina,Austria,neutral,0.703,0.224,0.073,Argentina,ok
-J,Argentina,Jordan,neutral,0.88,0.094,0.026,Argentina,ok
-J,Algeria,Austria,neutral,0.33,0.315,0.356,Austria,ok
-J,Algeria,Jordan,neutral,0.586,0.249,0.165,Algeria,ok
-J,Austria,Jordan,neutral,0.609,0.241,0.15,Austria,ok
-K,Portugal,DR Congo,neutral,0.698,0.225,0.077,Portugal,ok
-K,Portugal,Uzbekistan,neutral,0.67,0.229,0.101,Portugal,ok
-K,Portugal,Colombia,neutral,0.341,0.279,0.38,Colombia,ok
-K,DR Congo,Uzbekistan,neutral,0.296,0.357,0.347,Draw,ok
-K,DR Congo,Colombia,neutral,0.078,0.212,0.71,Colombia,ok
-K,Uzbekistan,Colombia,neutral,0.086,0.218,0.696,Colombia,ok
-L,England,Croatia,neutral,0.444,0.297,0.259,England,ok
-L,England,Ghana,neutral,0.78,0.157,0.063,England,ok
-L,England,Panama,neutral,0.695,0.212,0.093,England,ok
-L,Croatia,Ghana,neutral,0.69,0.226,0.084,Croatia,ok
-L,Croatia,Panama,neutral,0.598,0.249,0.153,Croatia,ok
-L,Ghana,Panama,neutral,0.211,0.276,0.514,Panama,ok
+﻿group,team_a,team_b,venue,P(A win),P(draw),P(B win),called,draw_risk,coverage
+A,Mexico,South Africa,home:Mexico,0.763,0.161,0.076,Mexico,False,ok
+A,Mexico,South Korea,home:Mexico,0.593,0.222,0.184,Mexico,False,ok
+A,Mexico,Czech Republic,home:Mexico,0.646,0.207,0.147,Mexico,False,ok
+A,South Africa,South Korea,neutral,0.152,0.248,0.6,South Korea,False,ok
+A,South Africa,Czech Republic,neutral,0.202,0.285,0.512,Czech Republic,False,ok
+A,South Korea,Czech Republic,neutral,0.414,0.29,0.296,South Korea,False,ok
+B,Canada,Bosnia and Herzegovina,home:Canada,0.728,0.186,0.086,Canada,False,ok
+B,Canada,Qatar,home:Canada,0.811,0.131,0.058,Canada,False,ok
+B,Canada,Switzerland,home:Canada,0.375,0.269,0.355,Canada,True,ok
+B,Bosnia and Herzegovina,Qatar,neutral,0.422,0.279,0.299,Bosnia and Herzegovina,False,ok
+B,Bosnia and Herzegovina,Switzerland,neutral,0.096,0.201,0.703,Switzerland,False,ok
+B,Qatar,Switzerland,neutral,0.074,0.132,0.794,Switzerland,False,ok
+C,Brazil,Morocco,neutral,0.461,0.286,0.253,Brazil,False,ok
+C,Brazil,Haiti,neutral,0.888,0.088,0.024,Brazil,False,ok
+C,Brazil,Scotland,neutral,0.719,0.177,0.104,Brazil,False,ok
+C,Morocco,Haiti,neutral,0.75,0.197,0.053,Morocco,False,ok
+C,Morocco,Scotland,neutral,0.575,0.273,0.152,Morocco,False,ok
+C,Haiti,Scotland,neutral,0.15,0.22,0.63,Scotland,False,ok
+D,United States,Paraguay,home:United States,0.305,0.298,0.397,Paraguay,True,ok
+D,United States,Australia,home:United States,0.333,0.279,0.388,Australia,True,ok
+D,United States,Turkey,home:United States,0.365,0.229,0.406,Turkey,False,ok
+D,Paraguay,Australia,neutral,0.388,0.32,0.291,Paraguay,True,ok
+D,Paraguay,Turkey,neutral,0.397,0.294,0.31,Paraguay,True,ok
+D,Australia,Turkey,neutral,0.375,0.28,0.345,Australia,True,ok
+E,Germany,Curaçao,neutral,0.894,0.081,0.024,Germany,False,ok
+E,Germany,Ivory Coast,neutral,0.595,0.253,0.153,Germany,False,ok
+E,Germany,Ecuador,neutral,0.29,0.324,0.386,Ecuador,True,ok
+E,Curaçao,Ivory Coast,neutral,0.091,0.216,0.693,Ivory Coast,False,ok
+E,Curaçao,Ecuador,neutral,0.015,0.121,0.864,Ecuador,False,ok
+E,Ivory Coast,Ecuador,neutral,0.098,0.317,0.585,Ecuador,False,ok
+F,Netherlands,Japan,neutral,0.337,0.286,0.378,Japan,True,ok
+F,Netherlands,Sweden,neutral,0.656,0.212,0.131,Netherlands,False,ok
+F,Netherlands,Tunisia,neutral,0.633,0.244,0.123,Netherlands,False,ok
+F,Japan,Sweden,neutral,0.673,0.207,0.119,Japan,False,ok
+F,Japan,Tunisia,neutral,0.631,0.243,0.127,Japan,False,ok
+F,Sweden,Tunisia,neutral,0.382,0.292,0.326,Sweden,True,ok
+G,Belgium,Egypt,neutral,0.558,0.268,0.175,Belgium,False,ok
+G,Belgium,Iran,neutral,0.462,0.272,0.266,Belgium,False,ok
+G,Belgium,New Zealand,neutral,0.659,0.242,0.1,Belgium,False,ok
+G,Egypt,Iran,neutral,0.272,0.29,0.438,Iran,False,ok
+G,Egypt,New Zealand,neutral,0.461,0.313,0.225,Egypt,False,ok
+G,Iran,New Zealand,neutral,0.575,0.27,0.154,Iran,False,ok
+H,Spain,Cape Verde,neutral,0.85,0.112,0.037,Spain,False,ok
+H,Spain,Saudi Arabia,neutral,0.818,0.136,0.046,Spain,False,ok
+H,Spain,Uruguay,neutral,0.52,0.283,0.197,Spain,False,ok
+H,Cape Verde,Saudi Arabia,neutral,0.313,0.338,0.349,Draw,True,ok
+H,Cape Verde,Uruguay,neutral,0.07,0.225,0.705,Uruguay,False,ok
+H,Saudi Arabia,Uruguay,neutral,0.08,0.243,0.678,Uruguay,False,ok
+I,France,Senegal,neutral,0.553,0.27,0.177,France,False,ok
+I,France,Iraq,neutral,0.718,0.211,0.071,France,False,ok
+I,France,Norway,neutral,0.535,0.257,0.209,France,False,ok
+I,Senegal,Iraq,neutral,0.537,0.27,0.193,Senegal,False,ok
+I,Senegal,Norway,neutral,0.312,0.276,0.412,Norway,False,ok
+I,Iraq,Norway,neutral,0.125,0.236,0.638,Norway,False,ok
+J,Argentina,Algeria,neutral,0.725,0.209,0.066,Argentina,False,ok
+J,Argentina,Austria,neutral,0.703,0.224,0.073,Argentina,False,ok
+J,Argentina,Jordan,neutral,0.88,0.094,0.026,Argentina,False,ok
+J,Algeria,Austria,neutral,0.33,0.315,0.356,Draw,True,ok
+J,Algeria,Jordan,neutral,0.586,0.249,0.165,Algeria,False,ok
+J,Austria,Jordan,neutral,0.609,0.241,0.15,Austria,False,ok
+K,Portugal,DR Congo,neutral,0.698,0.225,0.077,Portugal,False,ok
+K,Portugal,Uzbekistan,neutral,0.67,0.229,0.101,Portugal,False,ok
+K,Portugal,Colombia,neutral,0.341,0.279,0.38,Colombia,True,ok
+K,DR Congo,Uzbekistan,neutral,0.296,0.357,0.347,Draw,True,ok
+K,DR Congo,Colombia,neutral,0.078,0.212,0.71,Colombia,False,ok
+K,Uzbekistan,Colombia,neutral,0.086,0.218,0.696,Colombia,False,ok
+L,England,Croatia,neutral,0.444,0.297,0.259,England,False,ok
+L,England,Ghana,neutral,0.78,0.157,0.063,England,False,ok
+L,England,Panama,neutral,0.695,0.212,0.093,England,False,ok
+L,Croatia,Ghana,neutral,0.69,0.226,0.084,Croatia,False,ok
+L,Croatia,Panama,neutral,0.598,0.249,0.153,Croatia,False,ok
+L,Ghana,Panama,neutral,0.211,0.276,0.514,Panama,False,ok

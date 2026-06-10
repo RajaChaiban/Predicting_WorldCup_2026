@@ -10,16 +10,20 @@ from wc2026.models.calibrate import IsotonicThreeClass
 from wc2026.models.blend import rps_optimal_blend, apply_blend
 from wc2026.simulate.dixon_coles import fit_dixon_coles, team_lambdas
 from wc2026.simulate.montecarlo import simulate_wdl
-from wc2026.config import DEFAULT_HALF_LIFE_MONTHS, TRAIN_SINCE
+from wc2026.config import (DEFAULT_HALF_LIFE_MONTHS, TRAIN_SINCE,
+                           DEFAULT_DRAW_MARGIN, DEFAULT_DRAW_RISK_BAND)
 
 
 class Predictor:
     def __init__(self, half_life=DEFAULT_HALF_LIFE_MONTHS, use_mc=True, mc_n=10000,
-                 train_since=TRAIN_SINCE):
+                 train_since=TRAIN_SINCE, draw_margin=DEFAULT_DRAW_MARGIN,
+                 draw_risk_band=DEFAULT_DRAW_RISK_BAND):
         self.half_life = half_life
         self.use_mc = use_mc
         self.mc_n = mc_n
         self.train_since = train_since
+        self.draw_margin = draw_margin
+        self.draw_risk_band = draw_risk_band
 
     def fit(self, results):
         # Reconstruct Elo over FULL history (accurate current ratings), then train on a
@@ -104,7 +108,13 @@ class Predictor:
             sources.append(mc)
         p = apply_blend(sources, self.weights_)[0]
         coverage = "ok" if (team_a in self.ratings_ and team_b in self.ratings_) else "low"
-        imax = int(np.argmax(p))
-        called = team_a if imax == 0 else ("Draw" if imax == 1 else team_b)
-        return {"p_win": float(p[0]), "p_draw": float(p[1]), "p_loss": float(p[2]),
-                "called": called, "coverage_flag": coverage}
+        p_win, p_draw, p_loss = float(p[0]), float(p[1]), float(p[2])
+        # Draw-aware call: name the favourite, but upgrade to a draw when it only trails
+        # by <= draw_margin (genuinely even game). gap is how far the draw sits behind the
+        # leading win outcome; a small/negative gap means the draw is competitive.
+        top_win = team_a if p_win >= p_loss else team_b
+        gap = max(p_win, p_loss) - p_draw
+        called = "Draw" if gap <= self.draw_margin else top_win
+        draw_risk = bool(gap <= self.draw_risk_band)
+        return {"p_win": p_win, "p_draw": p_draw, "p_loss": p_loss,
+                "called": called, "draw_risk": draw_risk, "coverage_flag": coverage}

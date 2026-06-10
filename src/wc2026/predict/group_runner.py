@@ -11,7 +11,8 @@ def run_group_stage(predictor, fixtures):
             "P(A win)": round(r["p_win"], 3),
             "P(draw)": round(r["p_draw"], 3),
             "P(B win)": round(r["p_loss"], 3),
-            "called": r["called"], "coverage": r["coverage_flag"],
+            "called": r["called"], "draw_risk": r["draw_risk"],
+            "coverage": r["coverage_flag"],
         })
     return pd.DataFrame(rows)
 
@@ -36,6 +37,7 @@ def run_group_stage_labelled(predictor, fixtures_with_group):
             "P(A win)": round(r["p_win"], 3),
             "P(draw)": round(r["p_draw"], 3),
             "P(B win)": round(r["p_loss"], 3),
-            "called": r["called"], "coverage": r["coverage_flag"],
+            "called": r["called"], "draw_risk": r["draw_risk"],
+            "coverage": r["coverage_flag"],
         })
     return pd.DataFrame(rows)
