@@ -1,0 +1,73 @@
+﻿group,team_a,team_b,venue,P(A win),P(draw),P(B win),called,coverage
+A,Mexico,South Africa,home:Mexico,0.774,0.163,0.062,Mexico,ok
+A,Mexico,South Korea,home:Mexico,0.585,0.255,0.16,Mexico,ok
+A,Mexico,Czech Republic,home:Mexico,0.596,0.25,0.154,Mexico,ok
+A,South Africa,South Korea,neutral,0.145,0.247,0.608,South Korea,ok
+A,South Africa,Czech Republic,neutral,0.169,0.281,0.55,Czech Republic,ok
+A,South Korea,Czech Republic,neutral,0.337,0.295,0.368,Czech Republic,ok
+B,Canada,Bosnia and Herzegovina,home:Canada,0.676,0.217,0.107,Canada,ok
+B,Canada,Qatar,home:Canada,0.779,0.152,0.069,Canada,ok
+B,Canada,Switzerland,home:Canada,0.333,0.269,0.398,Switzerland,ok
+B,Bosnia and Herzegovina,Qatar,neutral,0.413,0.276,0.311,Bosnia and Herzegovina,ok
+B,Bosnia and Herzegovina,Switzerland,neutral,0.108,0.175,0.717,Switzerland,ok
+B,Qatar,Switzerland,neutral,0.065,0.141,0.794,Switzerland,ok
+C,Brazil,Morocco,neutral,0.527,0.26,0.212,Brazil,ok
+C,Brazil,Haiti,neutral,0.892,0.089,0.02,Brazil,ok
+C,Brazil,Scotland,neutral,0.743,0.173,0.084,Brazil,ok
+C,Morocco,Haiti,neutral,0.743,0.198,0.059,Morocco,ok
+C,Morocco,Scotland,neutral,0.56,0.282,0.157,Morocco,ok
+C,Haiti,Scotland,neutral,0.167,0.233,0.6,Scotland,ok
+D,United States,Paraguay,home:United States,0.363,0.277,0.36,United States,ok
+D,United States,Australia,home:United States,0.372,0.28,0.348,United States,ok
+D,United States,Turkey,home:United States,0.398,0.255,0.346,United States,ok
+D,Paraguay,Australia,neutral,0.375,0.301,0.324,Paraguay,ok
+D,Paraguay,Turkey,neutral,0.347,0.3,0.353,Turkey,ok
+D,Australia,Turkey,neutral,0.35,0.286,0.364,Turkey,ok
+E,Germany,Curaçao,neutral,0.873,0.099,0.028,Germany,ok
+E,Germany,Ivory Coast,neutral,0.622,0.242,0.136,Germany,ok
+E,Germany,Ecuador,neutral,0.331,0.276,0.394,Ecuador,ok
+E,Curaçao,Ivory Coast,neutral,0.119,0.193,0.687,Ivory Coast,ok
+E,Curaçao,Ecuador,neutral,0.022,0.106,0.872,Ecuador,ok
+E,Ivory Coast,Ecuador,neutral,0.13,0.248,0.622,Ecuador,ok
+F,Netherlands,Japan,neutral,0.384,0.283,0.333,Netherlands,ok
+F,Netherlands,Sweden,neutral,0.6,0.247,0.153,Netherlands,ok
+F,Netherlands,Tunisia,neutral,0.63,0.235,0.135,Netherlands,ok
+F,Japan,Sweden,neutral,0.558,0.265,0.177,Japan,ok
+F,Japan,Tunisia,neutral,0.584,0.26,0.157,Japan,ok
+F,Sweden,Tunisia,neutral,0.368,0.293,0.338,Sweden,ok
+G,Belgium,Egypt,neutral,0.625,0.224,0.151,Belgium,ok
+G,Belgium,Iran,neutral,0.454,0.259,0.287,Belgium,ok
+G,Belgium,New Zealand,neutral,0.728,0.186,0.087,Belgium,ok
+G,Egypt,Iran,neutral,0.216,0.324,0.46,Iran,ok
+G,Egypt,New Zealand,neutral,0.439,0.34,0.221,Egypt,ok
+G,Iran,New Zealand,neutral,0.565,0.272,0.163,Iran,ok
+H,Spain,Cape Verde,neutral,0.891,0.083,0.026,Spain,ok
+H,Spain,Saudi Arabia,neutral,0.871,0.094,0.035,Spain,ok
+H,Spain,Uruguay,neutral,0.567,0.243,0.191,Spain,ok
+H,Cape Verde,Saudi Arabia,neutral,0.29,0.318,0.391,Saudi Arabia,ok
+H,Cape Verde,Uruguay,neutral,0.079,0.187,0.734,Uruguay,ok
+H,Saudi Arabia,Uruguay,neutral,0.089,0.2,0.711,Uruguay,ok
+I,France,Senegal,neutral,0.607,0.257,0.136,France,ok
+I,France,Iraq,neutral,0.807,0.149,0.044,France,ok
+I,France,Norway,neutral,0.523,0.286,0.192,France,ok
+I,Senegal,Iraq,neutral,0.516,0.301,0.182,Senegal,ok
+I,Senegal,Norway,neutral,0.3,0.288,0.412,Norway,ok
+I,Iraq,Norway,neutral,0.119,0.22,0.66,Norway,ok
+J,Argentina,Algeria,neutral,0.716,0.197,0.086,Argentina,ok
+J,Argentina,Austria,neutral,0.704,0.202,0.093,Argentina,ok
+J,Argentina,Jordan,neutral,0.901,0.077,0.022,Argentina,ok
+J,Algeria,Austria,neutral,0.312,0.294,0.394,Austria,ok
+J,Algeria,Jordan,neutral,0.63,0.24,0.13,Algeria,ok
+J,Austria,Jordan,neutral,0.644,0.24,0.116,Austria,ok
+K,Portugal,DR Congo,neutral,0.805,0.149,0.046,Portugal,ok
+K,Portugal,Uzbekistan,neutral,0.701,0.195,0.104,Portugal,ok
+K,Portugal,Colombia,neutral,0.328,0.308,0.364,Colombia,ok
+K,DR Congo,Uzbekistan,neutral,0.277,0.308,0.415,Uzbekistan,ok
+K,DR Congo,Colombia,neutral,0.074,0.18,0.746,Colombia,ok
+K,Uzbekistan,Colombia,neutral,0.086,0.189,0.724,Colombia,ok
+L,England,Croatia,neutral,0.48,0.274,0.245,England,ok
+L,England,Ghana,neutral,0.832,0.13,0.038,England,ok
+L,England,Panama,neutral,0.762,0.168,0.07,England,ok
+L,Croatia,Ghana,neutral,0.724,0.204,0.072,Croatia,ok
+L,Croatia,Panama,neutral,0.63,0.225,0.145,Croatia,ok
+L,Ghana,Panama,neutral,0.235,0.293,0.472,Panama,ok
