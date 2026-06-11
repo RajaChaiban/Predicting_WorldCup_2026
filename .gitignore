@@ -8,5 +8,6 @@ __pycache__/
 
 # Documentation, specs & requirements — kept local, not published to GitHub
 *.md
+!README.md
 requirements.txt
 docs/
