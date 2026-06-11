@@ -36,20 +36,33 @@ def main():
     elo = elo[elo["date"] >= "2020-06-01"].reset_index(drop=True)
     X, y, meta = build_training_matrix(elo)
 
-    out = holdout_eval(X, y, meta, test_since=TEST_SINCE, train_years=TRAIN_YEARS)
+    # Production-aligned: same LR+XGB+Dixon-Coles MC blend the Predictor serves.
+    out = holdout_eval(X, y, meta, test_since=TEST_SINCE, train_years=TRAIN_YEARS,
+                       results=elo, use_mc=True)
 
     w = out["windows"]
     c = out["counts"]
-    print("=== Holdout evaluation ===")
+    print("=== Holdout evaluation (production-aligned: LR + XGB + Dixon-Coles MC) ===")
     print(f"Train window : {w['train'][0]} -> {w['train'][1]}   ({c['train']} matches)")
     print(f"Calibration  : {w['cal'][0]} -> {w['cal'][1]}   ({c['cal']} matches)")
     print(f"Test (holdout): {w['test'][0]} -> {w['test'][1]}   ({c['test']} matches)")
-    print(f"Blend weights [LR, XGB]: {w['blend_weights']}\n")
+    print(f"Blend sources {w['sources']}  weights {w['blend_weights']}\n")
 
     _line("OVERALL", out["all"])
     for yr, m in out["by_year"].items():
         _line(str(yr), m)
-    print("\nACC = share of matches whose W/D/L outcome the model's top pick got right.")
+
+    # Legacy LR+XGB-only number, for an apples-to-apples comparison with the old report.
+    legacy = holdout_eval(X, y, meta, test_since=TEST_SINCE, train_years=TRAIN_YEARS,
+                          use_mc=False)
+    print("\n--- For comparison: legacy LR+XGB-only (the pre-fix holdout) ---")
+    _line("OVERALL", legacy["all"])
+
+    a_new, a_old = out["all"]["acc"], legacy["all"]["acc"]
+    r_new, r_old = out["all"]["rps"], legacy["all"]["rps"]
+    print(f"\nProduction-aligned vs legacy:  ACC {a_new:.3f} vs {a_old:.3f}   "
+          f"RPS {r_new:.4f} vs {r_old:.4f}")
+    print("ACC = share of matches whose W/D/L outcome the model's top pick got right.")
 
 
 if __name__ == "__main__":
