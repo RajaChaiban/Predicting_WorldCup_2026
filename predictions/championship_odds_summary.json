@@ -1,0 +1,27 @@
+{
+  "n_sims": 10000,
+  "favorite": "Argentina",
+  "favorite_champ_pct": 21.2,
+  "top5": [
+    {
+      "team": "Argentina",
+      "champion_pct": 21.2
+    },
+    {
+      "team": "Spain",
+      "champion_pct": 13.2
+    },
+    {
+      "team": "Brazil",
+      "champion_pct": 9.1
+    },
+    {
+      "team": "Portugal",
+      "champion_pct": 7.8
+    },
+    {
+      "team": "Colombia",
+      "champion_pct": 7.6
+    }
+  ]
+}
